@@ -1,0 +1,19 @@
+[tool.poetry]
+name = "workout-api"
+version = "0.1.0"
+description = ""
+authors = ["Jeniffer"]
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fastapi = "^0.110.0"
+uvicorn = "^0.27.0"
+sqlalchemy = "^2.0.45"
+alembic = "^1.17.2"
+asyncpg = "^0.31.0"
+pydantic-settings = "^2.12.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
